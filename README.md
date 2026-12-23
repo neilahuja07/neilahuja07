@@ -21,13 +21,9 @@
 
 ## 🌐 Connect With Me
 
-<p>
-<a href="https://github.com/neilahuja07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
 
----
+\<p align="left"> \<a href="[https://github.com/neilahuja07](https://github.com/neilahuja07)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/neil-ahuja-11b874412/](https://www.linkedin.com/in/neil-ahuja-11b874412/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:neilahuja0107\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \</p>
+
 
 ## 💻 Tech Stack
 
